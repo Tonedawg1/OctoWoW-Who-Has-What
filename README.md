@@ -9,6 +9,7 @@ You can also exclude specific items, such as "Hearthstone" or "Fishing Pole" for
 Additionally, WhoHasWhat allows you to view snapshots of your characters' inventories, banks, equipped gear, and gold balances individually through convenient button shortcuts integrated directly into the game's bag, bank, and stats screens. These button toggles can be turned on or off in the options section (on by default).
 
 ## Screenshot Examples ##
+
 **Main Screen**
 ![WhoHasWhat Main Screen](WHW%20Main%20Screen.png)
 
