@@ -1,4 +1,4 @@
-#WhoHasWhat — OctoWoW#
+# WhoHasWhat — OctoWoW #
 
 Ever have to log between five alts trying to figure out who has your stack of copper bars? **WhoHasWhat** solves that.
 
