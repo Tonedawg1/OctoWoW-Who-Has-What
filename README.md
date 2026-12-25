@@ -8,6 +8,8 @@ You can also exclude specific items, such as "Hearthstone" or "Fishing Pole" for
 
 Additionally, WhoHasWhat allows you to view snapshots of your characters' inventories, banks, equipped gear, and gold balances individually through convenient button shortcuts integrated directly into the game's bag, bank, and stats screens. These button toggles can be turned on or off in the options section (on by default).
 
+Also worth noting, this runs on the normal octo client, no need for superwow or any other extra .dll's
+
 ## Installation ## 
 **[Download the latest release here!](https://github.com/Tonedawg1/OctoWoW-Who-Has-What/releases/latest)**
 
