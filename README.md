@@ -18,10 +18,13 @@ Additionally, WhoHasWhat allows you to view snapshots of your characters' invent
 ![WhoHasWhat Search Example](WHW%20Search%20Example.png)
 
 **Gear Check (can also be accessed from the button on your character's stats screen)**
-
 Tooltips and enchants are shown when hovering over an item as well.
 
 ![WhoHasWhat Gear Check](WHW%20Gear%20Check.png)
+
+**Item Exclusion List**
+You can exclude an item from all characters or specific ones, or exclude an entire character from showing if you want.
+![WhoHasWhat Exclusion List](WHW%20Exclusion%20List.png)
 
 **Inventory and Bank Snapshots (accessed from shortcut buttons on your backpack and bank)**
 
