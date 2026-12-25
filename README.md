@@ -13,6 +13,6 @@ Additionally, WhoHasWhat allows you to view snapshots of your characters' invent
 
 ![WhoHasWhat Main Screen](WHW%20Main%20Screen.png)
 
-**Example of Searching For an Item**
+**Example of Searching For an Item (and hovering over one to see where its stored)**
 
 ![WhoHasWhat Search Example](WHW%20Search%20Example.png)
