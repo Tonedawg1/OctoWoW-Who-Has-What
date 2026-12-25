@@ -9,27 +9,22 @@ You can also exclude specific items, such as "Hearthstone" or "Fishing Pole" for
 Additionally, WhoHasWhat allows you to view snapshots of your characters' inventories, banks, equipped gear, and gold balances individually through convenient button shortcuts integrated directly into the game's bag, bank, and stats screens. These button toggles can be turned on or off in the options section (on by default).
 
 ## Screenshot Examples ##
-**Main Screen**
-
+**Main Screen**<br>
 ![WhoHasWhat Main Screen](WHW%20Main%20Screen.png)
 
-**Example of Searching For an Item (and hovering over one to see where its stored)**
-
+**Example of Searching For an Item (and hovering over one to see where its stored)** <br>
 ![WhoHasWhat Search Example](WHW%20Search%20Example.png)
 
-**Gear Check (can also be accessed from the button on your character's stats screen)**<br>
+**Gear Check (can also be accessed from the button on your character's stats screen)** <br>
 Tooltips and enchants are shown when hovering over an item as well.
-
 ![WhoHasWhat Gear Check](WHW%20Gear%20Check.png)
 
 **Item Exclusion List** <br>
 You can exclude an item from all characters or specific ones, or exclude an entire character from showing if you want.
 ![WhoHasWhat Exclusion List](WHW%20Exclusion%20List.png)
 
-**Inventory and Bank Snapshots (accessed from shortcut buttons on your backpack and bank)**
-
+**Inventory and Bank Snapshots (accessed from shortcut buttons on your backpack and bank)** <br>
 ![WhoHasWhat Inventory and Bank Snapshots](WHW%20Inventory%20and%20Bank%20Snapshots.png)
 
-**Total Gold (accessed by clicking on the gold in your bag)**
-
+**Total Gold (accessed by clicking on the gold in your bag)** <br>
 ![WhoHasWhat Total Gold](WHW%20Total%20Gold.png)
