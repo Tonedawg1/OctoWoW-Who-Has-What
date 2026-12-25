@@ -12,7 +12,7 @@ Also worth noting, this runs on the normal octo client, no need for superwow or 
 
 ## Installation ## 
 **[Download the latest release here!](https://github.com/Tonedawg1/OctoWoW-Who-Has-What/releases/latest)** <br>
-(make sure to open and close your bags and banks once to add them to the list)
+(make sure to open and close your bags and banks once on each character to add them to the list)
 
 ## Screenshot Examples ##
 **Main Screen**<br>
