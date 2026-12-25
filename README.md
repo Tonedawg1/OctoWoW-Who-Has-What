@@ -10,21 +10,21 @@ Additionally, WhoHasWhat allows you to view snapshots of your characters' invent
 
 ## Screenshot Examples ##
 **Main Screen**<br>
-![WhoHasWhat Main Screen](WHW%20Main%20Screen.png)
+![WhoHasWhat Main Screen](Screenshots/WHW%20Main%20Screen.png)
 
 **Example of Searching For an Item (and hovering over one to see where its stored)** <br>
-![WhoHasWhat Search Example](WHW%20Search%20Example.png)
+![WhoHasWhat Search Example](Screenshots/WHW%20Search%20Example.png)
 
 **Gear Check (can also be accessed from the button on your character's stats screen)** <br>
 Tooltips and enchants are shown when hovering over an item as well.
-![WhoHasWhat Gear Check](WHW%20Gear%20Check.png)
+![WhoHasWhat Gear Check](Screenshots/WHW%20Gear%20Check.png)
 
 **Item Exclusion List** <br>
 You can exclude an item from all characters or specific ones, or exclude an entire character from showing if you want.
-![WhoHasWhat Exclusion List](WHW%20Exclusion%20List.png)
+![WhoHasWhat Exclusion List](Screenshots/WHW%20Exclusion%20List.png)
 
 **Inventory and Bank Snapshots (accessed from shortcut buttons on your backpack and bank)** <br>
-![WhoHasWhat Inventory and Bank Snapshots](WHW%20Inventory%20and%20Bank%20Snapshots.png)
+![WhoHasWhat Inventory and Bank Snapshots](Screenshots/WHW%20Inventory%20and%20Bank%20Snapshots.png)
 
 **Total Gold (accessed by clicking on the gold in your bag)** <br>
-![WhoHasWhat Total Gold](WHW%20Total%20Gold.png)
+![WhoHasWhat Total Gold](Screenshots/WHW%20Total%20Gold.png)
