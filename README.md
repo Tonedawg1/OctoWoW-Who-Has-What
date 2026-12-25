@@ -16,3 +16,15 @@ Additionally, WhoHasWhat allows you to view snapshots of your characters' invent
 **Example of Searching For an Item (and hovering over one to see where its stored)**
 
 ![WhoHasWhat Search Example](WHW%20Search%20Example.png)
+
+**Gear Check (can also be accessed from the button on your character's stats screen)**
+
+![WhoHasWhat Gear Check](WHW%20Gear%20Check.png)
+
+**Inventory and Bank Snapshots (accessed from shortcut buttons on your backpack and bank)**
+
+![WhoHasWhat Inventory and Bank Snapshots](WHW%20Inventory%20and%20Bank%20Snapshots.png)
+
+**Total Gold (accessed by clicking on the gold in your bag) **
+
+![WhoHasWhat Total Gold](WHW%20Total%20Gold.png)
