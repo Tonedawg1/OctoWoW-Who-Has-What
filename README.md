@@ -6,7 +6,7 @@ This addon remembers what each of your characters has in their bags, bank, and e
 
 You can also exclude specific items, such as "Hearthstone" or "Fishing Pole" for example. Or exclude entire characters from your search results if desired.
 
-The newest features now include profession tracking with enhanced tooltips (toggleable in options) and a pending mail tracker for mail sent to your alts.
+The newest features include profession tracking, recipe lookup, recipe tooltips (toggleable in the options menu), and a mail tracker for pending mail sent between your characters.
 
 Additionally, WhoHasWhat allows you to view snapshots of your characters' inventories, banks, equipped gear, and gold balances individually through convenient button shortcuts integrated directly into the game's bag, bank, and stats screens. These button toggles can be turned on or off in the options section (on by default).
 
@@ -14,7 +14,7 @@ Also worth noting, this runs on the normal octo client, no need for superwow or 
 
 ## Installation ## 
 **[Download the latest release here!](https://github.com/Tonedawg1/OctoWoW-Who-Has-What/releases/latest)** <br>
-(make sure to open and close your bags, banks, and profession tabs once on each character to add them to the list)
+(make sure to open and close your bags, banks, profession tabs, and mailboxes once on each character to add them to the list)
 
 ## Screenshot Examples ##
 **Main Screen**<br>
