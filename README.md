@@ -14,7 +14,7 @@ Also worth noting, this runs on the normal octo client, no need for superwow or 
 
 ## Installation ## 
 **[Download the latest release here!](https://github.com/Tonedawg1/OctoWoW-Who-Has-What/releases/latest)** <br>
-(make sure to open and close your bags, banks, profession tabs, and mailboxes at least once on each character to add them to the list. After the initial scans everything should function without having to constantly check spots)
+Make sure to open and close your bags, banks, profession tabs, and mailboxes at least once on each character to add them to the list. After the initial scans everything should function without having to constantly check spots.
 
 ## Screenshot Examples ##
 **Main Screen**<br>
