@@ -39,5 +39,4 @@ You can exclude an item from all characters or specific ones, or exclude an enti
 ![WhoHasWhat Mail Tracker](Screenshots/WHW%20Mail%20Tracker.png)
 
 **Profession Check (accessed from the Skills panel shortcut or /pc)** <br>
-View your characters' professions, learned recipes, and eligibility to learn new recipes.
 ![WhoHasWhat Profession Check](Screenshots/WHW%20Profession%20Check.png)
