@@ -34,3 +34,10 @@ You can exclude an item from all characters or specific ones, or exclude an enti
 
 **Total Gold (accessed by clicking on the gold in your bag)** <br>
 ![WhoHasWhat Total Gold](Screenshots/WHW%20Total%20Gold.png)
+
+**Mail Tracker (accessed from the mailbox shortcut or /mailtrack)** <br>
+![WhoHasWhat Mail Tracker](Screenshots/WHW%20Mail%20Tracker.png)
+
+**Profession Check (accessed from the Skills panel shortcut or /pc)** <br>
+View your characters' professions, learned recipes, and eligibility to learn new recipes.
+![WhoHasWhat Profession Check](Screenshots/WHW%20Profession%20Check.png)
