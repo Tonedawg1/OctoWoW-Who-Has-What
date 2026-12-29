@@ -2,9 +2,11 @@
 
 Ever have to log between five alts trying to figure out who has your stack of copper bars? **WhoHasWhat** solves that.
 
-This addon remembers what each of your characters has in their bags, bank, equipped gear, their professions, pending mail to other alts, and how much gold they have. Then it gives you a consolidated, searchable list of your characters' belongings and even tells you whether an item is in their inventory or bank.
+This addon remembers what each of your characters has in their bags, bank, equipped gear, as well as how much gold they have. Then it gives you a consolidated, searchable list of your characters' belongings and even tells you whether an item is in their inventory or bank.
 
 You can also exclude specific items, such as "Hearthstone" or "Fishing Pole" for example. Or exclude entire characters from your search results if desired.
+
+The newest features now include profession tracking with enhanced toolbars (toggleable in options) and a pending mail tracker for mail sent to your alts.
 
 Additionally, WhoHasWhat allows you to view snapshots of your characters' inventories, banks, equipped gear, and gold balances individually through convenient button shortcuts integrated directly into the game's bag, bank, and stats screens. These button toggles can be turned on or off in the options section (on by default).
 
