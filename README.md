@@ -11,6 +11,7 @@ The newest features include profession tracking, recipe lookup, recipe tooltips 
 Additionally, WhoHasWhat allows you to view snapshots of your characters' inventories, banks, equipped gear, and gold balances individually through convenient button shortcuts integrated directly into the game's bag, bank, and stats screens. These button toggles can be turned on or off in the options section (on by default).
 
 Also worth noting, this runs on the normal octo client, no need for superwow or any other extra .dll's
+Having to scroll over items twice sometimes is an unfortunate limitation of the client's engine but a minor inconvenience at best. 
 
 ## Installation ## 
 **[Download the latest release here!](https://github.com/Tonedawg1/OctoWoW-Who-Has-What/releases/latest)** <br>
